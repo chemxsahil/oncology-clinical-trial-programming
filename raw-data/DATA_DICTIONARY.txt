@@ -1,0 +1,21 @@
+AX101-201 — Synthetic Raw Data Transfer Package
+All records are synthetic and intended only for educational programming practice.
+
+Study context: fictional Phase II advanced NSCLC study; 60 participants; AX-101 vs Standard of Care.
+Files are source-style raw datasets, not SDTM.
+
+raw_demographics.csv: subject, site, age, sex, race, ethnicity, country, consent/randomization dates, arm, death flag.
+raw_disposition.csv: events, event date, status, reason.
+raw_exposure.csv: treatment/cycle, dose, unit, route, dates.
+raw_adverse_events.csv: AE term, dates, severity, seriousness, relatedness, action.
+raw_concomitant_medications.csv: medication, indication, dates, dose, unit, route.
+raw_medical_history.csv: condition, start date, ongoing flag.
+raw_laboratory.csv: test, result, unit, visit, date, fasting.
+raw_vital_signs.csv: height, weight, BP, pulse, temperature, visit/date.
+raw_ecg.csv: heart rate, QTc, interpretation, visit/date.
+raw_tumor_identification.csv: lesion ID/type/location, visit/date.
+raw_tumor_measurements.csv: lesion diameter per assessment.
+raw_response_assessments.csv: simplified response categories by visit.
+
+Limitations: mock data are simplified. Treatment allocation is not a valid randomization.
+Tumor response is not derived per RECIST 1.1. This package is not for clinical/regulatory use.
